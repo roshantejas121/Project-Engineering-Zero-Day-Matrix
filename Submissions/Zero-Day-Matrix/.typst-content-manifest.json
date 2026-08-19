@@ -1,0 +1,11 @@
+{
+  "task_kind": "new-document",
+  "output": "pdf",
+  "signals": [],
+  "hard_constraints": ["single PDF submission", "three toxic feature pairs", "conflict explanations", "exploit explanations", "feature removal decisions", "PM justification sentences"],
+  "content_features": {
+    "code_blocks": 0,
+    "defined_terms": 2,
+    "portrait_images": 0
+  }
+}
