@@ -1,0 +1,10 @@
+{
+  "entry": "main.typ",
+  "metadata": {
+    "author": "Manus AI",
+    "subtitle": "UniTrade V1 Requirement Contradiction Report",
+    "title": "The Zero-Day Matrix"
+  },
+  "mode": "report",
+  "theme": "report-theme.typ"
+}
